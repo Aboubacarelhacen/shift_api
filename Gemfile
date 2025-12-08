@@ -33,7 +33,7 @@ gem "kaminari"
 gem "ransack"
 
 # Serialization
-gem "active_model_serializers", "~> 0.10.0"
+gem "active_model_serializers", "~> 0.10.16"
 
 # API documentation (Swagger/OpenAPI)
 gem "rswag-api"
